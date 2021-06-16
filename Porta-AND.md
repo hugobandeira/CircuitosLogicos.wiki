@@ -8,6 +8,7 @@ Se e, somente se, todas as entradas estiverem em estado lógico alto, ou seja, u
 
 ![(Imagem B – CI 74HC08n Circuito Lógico AND)](https://uploads.filipeflop.com/2019/10/imagem3-3-300x185.png)
 
+![Tabela verdade - AND](https://github.com/hugobandeira/CircuitosLogicos/blob/main/Captura%20de%20Tela%202021-06-16%20a%CC%80s%2018.57.45.png)
 
 
 
