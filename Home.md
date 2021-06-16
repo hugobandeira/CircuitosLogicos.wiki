@@ -7,8 +7,8 @@ Um circuito lógico se faz importante quando, por exemplo, é necessário contro
 
 ### O que são portas lógicas?
 #### [Porta AND](https://github.com/hugobandeira/CircuitosLogicos/wiki/Porta-AND) 
-### Porta OR
-### Porta NOT
-### Porta NOR
-### Porta NAND
-### Porta XOR e XNOR
+#### Porta OR
+#### Porta NOT
+#### Porta NOR
+#### Porta NAND
+#### Porta XOR e XNOR
