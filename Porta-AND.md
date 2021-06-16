@@ -11,6 +11,11 @@ Se e, somente se, todas as entradas estiverem em estado lógico alto, ou seja, u
 ![Tabela verdade - AND](https://github.com/hugobandeira/CircuitosLogicos/blob/main/Captura%20de%20Tela%202021-06-16%20a%CC%80s%2018.57.45.png)
 
 
+Matematicamente, temos que a multiplicação de qualquer numero por 0 é 0, logo basta uma única entrada ser 0 para termos a saída 0 nas portas AND.
+
+
+
+
 
 
 
