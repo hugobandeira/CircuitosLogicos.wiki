@@ -11,7 +11,7 @@ Se e, somente se, todas as entradas estiverem em estado lógico alto, ou seja, u
 
 Matematicamente, temos que a multiplicação de qualquer numero por 0 é 0, logo basta uma única entrada ser 0 para termos a saída 0 nas portas AND.
 
-
+![](https://uploads.filipeflop.com/2019/10/imagem4-4.png)
 
 
 
