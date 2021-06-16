@@ -5,3 +5,5 @@ Se e, somente se, todas as entradas estiverem em estado lógico alto, ou seja, u
 
 
 ![https://github.com/hugobandeira/CircuitosLogicos/blob/main/imagem2-7.png](ASDFASDFASD)
+
+
