@@ -1,0 +1,3 @@
+Estas portas possuem uma lógica mais complexa, visto que elas são a junção de outras portas lógicas. No caso da XOR, temos a lógica de que a saída será 5 V se, e somente se, uma única entrada for 5 V. No caso de duas entradas forem 5 V ou as duas forem 0 V, temos a saída em nível lógico baixo, ou seja , 0. Na porta XNOR, temos a inversão da saída da XOR.
+
+![](https://uploads.filipeflop.com/2019/10/imagem20.png)

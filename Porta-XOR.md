@@ -1,1 +1,0 @@
-Porta XOR e XNOR
