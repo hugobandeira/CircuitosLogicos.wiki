@@ -6,7 +6,7 @@ Se qualquer um dos pinos de entrada forem energizados, temos uma saída energiza
 
 
 
-
+![](https://github.com/hugobandeira/CircuitosLogicos/blob/main/Captura%20de%20Tela%202021-06-16%20a%CC%80s%2021.16.19.png)
 
 Diferente da lógica multiplicativa, temos na lógica aditiva que a soma de qualquer número mais 1 é alguma coisa maior que 0, então teremos a saída do sistema diferente de 0, logo basta somente uma das entradas estarem em um nível lógico alto para termos a saída em nível lógico alto.
 
