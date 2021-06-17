@@ -10,5 +10,5 @@ Um circuito lógico se faz importante quando, por exemplo, é necessário contro
 #### [Porta OR](https://github.com/hugobandeira/CircuitosLogicos/wiki/Porta-OR)
 #### [Porta NOT](https://github.com/hugobandeira/CircuitosLogicos/wiki/Porta-NOT)
 #### [Porta NOR](https://github.com/hugobandeira/CircuitosLogicos/wiki/Porta-NOR)
-#### [Porta NAND](https://github.com/hugobandeira/CircuitosLogicos/wiki/Porta-NAD)
+#### [Porta NAND](https://github.com/hugobandeira/CircuitosLogicos/wiki/Porta-NAND)
 #### [Porta XOR e XNOR]()
