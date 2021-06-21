@@ -1,0 +1,9 @@
+Nesse caso de uso, vamos usar um simulador online que contém os seguintes equipamentos
+
+
+Nome	  | Quantidade	 |  Componente
+--------- | ------------ | --------------
+U1	  | 1	         | Arduino Uno R3
+Rpot1	  | 1	         | 250 kΩ Potenciômetro
+D1	  | 1	         | Branco LED
+R2	  | 1	         | 300 Ω Resistor
