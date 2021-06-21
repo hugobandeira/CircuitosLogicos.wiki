@@ -17,3 +17,6 @@ Tinkercad é um programa de modelagem tridimensional online gratuito que roda em
 O projeto que será simulado é um Sensor de Luminosidade do Ambiente
 
 ![](https://github.com/hugobandeira/CircuitosLogicos/blob/main/Sensor%20de%20Luminosidade%20do%20Ambiente.png)
+
+Link do projeto 
+https://www.tinkercad.com/embed/hKuIteqYXgr
