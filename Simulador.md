@@ -20,3 +20,9 @@ O projeto que será simulado é um Sensor de Luminosidade do Ambiente
 
 Link do projeto 
 https://www.tinkercad.com/embed/hKuIteqYXgr
+
+
+
+Nesse projeto eu vou estar lendo a pino analógico na porta A0, se o A0 for maior que o valor X definido no projeto como 200, ele vai ligar a lampada não vai desligar a lampada. 
+
+Esse valor X pode ir de 0 a 1023, sendo o máximo que o sensor consegue ler
